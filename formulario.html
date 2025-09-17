@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encuesta de Servicio</title>
+</head>
+<body>
+  <h1>Encuesta de Atención al Cliente</h1>
+  
+  <form action="https://formspree.io/f/xdklryno" method="POST">
+    
+    <!-- Correo electrónico -->
+    <label for="email">Correo electrónico:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+    
+    <!-- Preguntas -->
+    <label>¿Fue recibido/a de manera cordial al llegar al restaurante?</label><br>
+    <select name="cordialidad" required>
+      <option value="">Seleccione una opción</option>
+      <option value="Sí">Sí</option>
+      <option value="No">No</option>
+    </select><br><br>
+
+    <label>¿El personal fue amable y respetuoso durante su visita?</label><br>
+    <select name="amabilidad" required>
+      <option value="">Seleccione una opción</option>
+      <option value="Sí">Sí</option>
+      <option value="No">No</option>
+    </select><br><br>
+
+    <label>¿El tiempo de espera para recibir el menú fue adecuado?</label><br>
+    <select name="tiempo_menu" required>
+      <option value="">Seleccione una opción</option>
+      <option value="Sí">Sí</option>
+      <option value="No">No</option>
+    </select><br><br>
+
+    <label>¿Le explicaron bien los platos o resolvieron sus dudas sobre el menú?</label><br>
+    <select name="explicacion_menu" required>
+      <option value="">Seleccione una opción</option>
+      <option value="Sí">Sí</option>
+      <option value="No">No</option>
+    </select><br><br>
+
+    <label>¿El mesero/a estuvo disponible cuando necesitó algo?</label><br>
+    <select name="disponibilidad_mesero" required>
+      <option value="">Seleccione una opción</option>
+      <option value="Sí">Sí</option>
+      <option value="No">No</option>
+    </select><br><br>
+
+    <label>¿Cómo calificaría la actitud del personal durante su visita?</label><br>
+    <input type="text" name="actitud_personal" placeholder="Por ejemplo: Excelente, Buena, Regular, Mala" required><br><br>
+
+    <label>¿Se sintió bien atendido/a durante toda su experiencia en el restaurante?</label><br>
+    <select name="bien_atendido" required>
+      <option value="">Seleccione una opción</option>
+      <option value="Sí">Sí</option>
+      <option value="No">No</option>
+    </select><br><br>
+
+    <label>¿Hubo algún inconveniente con el servicio? Si es así, ¿cómo se resolvió?</label><br>
+    <textarea name="inconveniente" rows="4" placeholder="Describa el inconveniente y cómo se resolvió (si aplica)"></textarea><br><br>
+
+    <label>En una escala del 1 al 10, ¿qué tan satisfecho/a quedó con el servicio de atención recibido?</label><br>
+    <input type="number" name="satisfaccion" min="1" max="10" required><br><br>
+
+    <!-- Botón de envío -->
+    <button type="submit">Enviar respuestas</button>
+
+  </form>
+</body>
+</html>
